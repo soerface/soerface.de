@@ -41,8 +41,9 @@ WLED-Geräten in deinem lokalen Netzwerk.
   wählst, z. B. im Handyspeicher oder in einem Cloud-Speicher deiner Wahl. Wohin die Datei geht,
   bestimmst du; für diesen Ort gelten die Bedingungen seines Anbieters.
 - **Android-Sicherung.** Wenn du die Sicherung von Android (z. B. Google-Sicherung) eingeschaltet
-  hast, kann Android die Daten der App wie bei anderen Apps in deinem Sicherungskonto sichern.
-  Das steuerst du in den Android-Einstellungen; wir erhalten diese Daten nicht.
+  hast, kann Android die Daten der App wie bei anderen Apps in deinem Sicherungskonto sichern
+  (ohne die Kalibrierungsfotos: die schließt die App davon aus, auch bei der Übertragung auf ein
+  neues Handy). Das steuerst du in den Android-Einstellungen; wir erhalten diese Daten nicht.
 
 ### Weitergabe
 
@@ -109,7 +110,8 @@ network.
   photos) as one ZIP file wherever you choose in Android's file picker, e.g. phone storage or a
   cloud drive of your choice. You decide where the file goes; that place's provider's terms apply.
 - **Android backup.** If you have turned on Android's backup (e.g. Google backup), Android may back
-  up the app's data to your backup account like that of other apps. You control this in Android's
+  up the app's data to your backup account like that of other apps (without the calibration
+  photos: the app leaves them out, also when moving to a new phone). You control this in Android's
   settings; we do not receive this data.
 
 ### Sharing
