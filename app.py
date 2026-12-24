@@ -5,17 +5,18 @@ from flask_wtf.csrf import CSRFProtect
 from markupsafe import Markup
 
 import env
-from sections import blog, quiz, talks, tools
+from sections import apps, blog, quiz, talks, tools
 from markdown import markdown
 
 blueprints = [
+    apps.bp,
     blog.bp,
     quiz.bp,
     talks.bp,
     tools.bp,
 ]
 
-hidden_blueprints = ["quiz", "talks"]
+hidden_blueprints = ["apps", "quiz", "talks"]
 
 if env.GITHUB_REPOSITORY and not env.CNAME:
     owner, sep, repo = env.GITHUB_REPOSITORY.partition("/")
